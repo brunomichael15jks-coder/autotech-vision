@@ -1,0 +1,18 @@
+
+{
+  "name": "autotech-vision",
+  "version": "5.6.0",
+  "private": true,
+  "description": "AutoTech Vision AI backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5"
+  }
+}
